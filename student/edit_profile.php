@@ -180,6 +180,7 @@ if (!$departments) {
 
     <title>Edit Profile | CampusMate</title>
 
+    <script src="/CampusMate/assets/js/theme.js?v=20261201-theme-1"></script>
     <link rel="stylesheet" href="/CampusMate/assets/css/profile.css">
     <link rel="stylesheet" href="/CampusMate/assets/css/auth.css">
 
@@ -200,6 +201,7 @@ if (!$departments) {
         }
     </style>
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
 </head>
 
 <body>

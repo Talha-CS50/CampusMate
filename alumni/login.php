@@ -74,8 +74,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alumni Login | CampusMate</title>
+    <script src="/CampusMate/assets/js/theme.js?v=20261201-theme-1"></script>
     <link rel="stylesheet" href="/CampusMate/assets/css/auth.css">
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
 </head>
 <body>
 <div class="auth-page">

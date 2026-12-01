@@ -16,6 +16,12 @@ function studyGroupsRedirect(): void
     exit;
 }
 
+function studyGroupsPrivatePageRedirect(int $groupId): void
+{
+    header('Location: study_group.php?id=' . $groupId);
+    exit;
+}
+
 $studentId = (int)$_SESSION['student_db_id'];
 if (empty($_SESSION['study_groups_csrf'])) {
     $_SESSION['study_groups_csrf'] = bin2hex(random_bytes(32));
@@ -122,7 +128,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
 
             $_SESSION['study_groups_flash'] = 'Your study group was created.';
-            studyGroupsRedirect();
+            studyGroupsPrivatePageRedirect($newGroupId);
         }
     } elseif ($action === 'join_group' && $groupId && $groupId > 0) {
         mysqli_begin_transaction($conn);
@@ -204,7 +210,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         if ($error === '') {
             $_SESSION['study_groups_flash'] = 'You joined the study group.';
-            studyGroupsRedirect();
+            studyGroupsPrivatePageRedirect($groupId);
         }
     } elseif ($action === 'leave_group' && $groupId && $groupId > 0) {
         $ownerStmt = mysqli_prepare(
@@ -485,6 +491,12 @@ include __DIR__ . '/../includes/header.php';
                         <div class="study-group-actions">
                             <?php if ($isOwner): ?>
                                 <span class="study-group-status">You created this group</span>
+                                <a
+                                    class="study-group-private-link"
+                                    href="study_group.php?id=<?= (int)$group['group_id'] ?>"
+                                >
+                                    Open private group
+                                </a>
                                 <form method="POST">
                                     <input type="hidden" name="csrf_token" value="<?= studyGroupsEscape($_SESSION['study_groups_csrf']) ?>">
                                     <input type="hidden" name="action" value="delete_group">
@@ -495,6 +507,12 @@ include __DIR__ . '/../includes/header.php';
                                 </form>
                             <?php elseif ($isMember): ?>
                                 <span class="study-group-status">You are a member</span>
+                                <a
+                                    class="study-group-private-link"
+                                    href="study_group.php?id=<?= (int)$group['group_id'] ?>"
+                                >
+                                    Open private group
+                                </a>
                                 <form method="POST">
                                     <input type="hidden" name="csrf_token" value="<?= studyGroupsEscape($_SESSION['study_groups_csrf']) ?>">
                                     <input type="hidden" name="action" value="leave_group">
@@ -733,6 +751,17 @@ include __DIR__ . '/../includes/header.php';
 
     .study-group-actions form {
         margin-left: auto;
+    }
+
+    .study-group-private-link {
+        color: #4f46e5;
+        font-size: 14px;
+        font-weight: 650;
+        text-decoration: none;
+    }
+
+    .study-group-private-link:hover {
+        text-decoration: underline;
     }
 
     .study-group-secondary {

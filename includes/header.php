@@ -24,8 +24,10 @@ $studyGroupsUrl = $isStudentLoggedIn
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <script src="/CampusMate/assets/js/theme.js?v=20261201-theme-1"></script>
     <link rel="stylesheet" href="/CampusMate/assets/css/style.css?v=20261124-login-dropdown-1">
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
 
     <title>Campus Mate</title>
 </head>
@@ -84,6 +86,15 @@ $studyGroupsUrl = $isStudentLoggedIn
             </nav>
 
             <div class="nav-buttons">
+                <button
+                    class="theme-toggle theme-toggle-nav"
+                    type="button"
+                    data-theme-toggle
+                    aria-label="Switch to dark mode"
+                    title="Switch to dark mode"
+                >
+                    <span aria-hidden="true">🌙</span>
+                </button>
 
                 <?php if ($isAdminLoggedIn): ?>
 

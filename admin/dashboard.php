@@ -558,6 +558,7 @@ $adminName = e($_SESSION['admin_name'] ?? 'Admin');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/CampusMate/assets/js/theme.js?v=20261201-theme-1"></script>
     <title>Admin Dashboard | CampusMate</title>
     <style>
         * { box-sizing: border-box; }
@@ -668,6 +669,7 @@ $adminName = e($_SESSION['admin_name'] ?? 'Admin');
         }
     </style>
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
 </head>
 <body>
     <header class="topbar">

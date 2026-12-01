@@ -160,10 +160,13 @@ if ($department_result) {
 
     <title>Create Account - Campus Mate</title>
 
+    <script src="/CampusMate/assets/js/theme.js?v=20261201-theme-1"></script>
     <link rel="stylesheet"
           href="/CampusMate/assets/css/auth.css">
     <link rel="stylesheet"
           href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
+    <link rel="stylesheet"
+          href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
 
 </head>
 

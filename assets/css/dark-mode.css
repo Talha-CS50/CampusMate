@@ -1,0 +1,422 @@
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    background: #fff;
+    color: #334155;
+    font: inherit;
+    font-size: 19px;
+    cursor: pointer;
+    transition: background .2s, border-color .2s, transform .2s;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-1px);
+    border-color: #a5b4fc;
+    background: #f5f3ff;
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid rgba(99, 102, 241, .35);
+    outline-offset: 2px;
+}
+
+.theme-toggle-floating {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 2000;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .16);
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    background: #0b1120;
+}
+
+html[data-theme="dark"] body {
+    background: #0b1120 !important;
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] :is(
+    .navbar,
+    .footer,
+    .footer-main,
+    .footer-bottom,
+    .hero,
+    .features-section,
+    .notices-section,
+    .opportunities-section,
+    .cta-box,
+    .main-circle,
+    .circle-inner,
+    .visual-card,
+    .feature-card,
+    .notice-card,
+    .notice-list,
+    .notice-list-item,
+    .opportunity-card,
+    .opportunity-meta,
+    .opportunity-icon,
+    .auth-page,
+    .auth-container,
+    .auth-form-section,
+    .dashboard-page,
+    .dashboard-nav,
+    .dashboard-card,
+    .dashboard-wrapper,
+    .dashboard-stat,
+    .shortcut-card,
+    .dashboard-table-wrap,
+    .dashboard-empty,
+    .study-banner,
+    .notices-search,
+    .notices-list,
+    .notice-detail-card,
+    .notice-entry,
+    .notices-empty,
+    .opportunities-page,
+    .opportunity-entry,
+    .opportunities-empty,
+    .campus-issues-page,
+    .issue-submit-card,
+    .campus-issue-card,
+    .campus-issues-empty,
+    .study-groups-page,
+    .study-group-create,
+    .study-group-card,
+    .study-groups-empty,
+    .private-study-group-page,
+    .private-study-group-card,
+    .alumni-opportunity-form,
+    .edit-profile-container,
+    .profile-card,
+    .topbar,
+    .stat-card,
+    .panel,
+    .login-card,
+    .login-options,
+    [class*="-page"],
+    [class*="-card"],
+    [class*="-panel"],
+    article,
+    table
+) {
+    border-color: #334155 !important;
+    background-color: #111827 !important;
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] :is(
+    .hero,
+    .cta-box,
+    .study-banner,
+    .auth-page,
+    .dashboard-page,
+    [class*="-page"]
+) {
+    background: #0f172a !important;
+}
+
+html[data-theme="dark"] :is(
+    .hero-badge,
+    .circle-inner,
+    .visual-card,
+    .feature-card,
+    .notice-card,
+    .notice-list,
+    .opportunity-card,
+    .opportunity-meta,
+    .auth-container,
+    .dashboard-card,
+    .dashboard-stat,
+    .shortcut-card,
+    .dashboard-empty,
+    .study-banner,
+    .notices-search,
+    .notice-detail-card,
+    .notice-entry,
+    .notices-empty,
+    .opportunity-entry,
+    .opportunities-empty,
+    .issue-submit-card,
+    .campus-issue-card,
+    .campus-issues-empty,
+    .study-group-create,
+    .study-group-card,
+    .study-groups-empty,
+    .private-study-group-card,
+    .alumni-opportunity-form,
+    .edit-profile-container,
+    .profile-card,
+    .stat-card,
+    .panel,
+    .login-card,
+    .login-options,
+    [class*="-card"],
+    [class*="-panel"],
+    article
+) {
+    background: #111827 !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .2) !important;
+}
+
+html[data-theme="dark"] :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    p,
+    label,
+    li,
+    small,
+    strong,
+    td,
+    th,
+    .stat-label,
+    .section-heading,
+    .notice-list-item small,
+    .company,
+    .muted,
+    .panel-intro,
+    .opportunity-entry-date,
+    .opportunity-organization,
+    .campus-issue-date,
+    .study-group-members,
+    .study-group-owner,
+    .private-study-group-organizer,
+    .private-study-group-joined,
+    .form-heading p,
+    .switch-auth,
+    .dashboard-content p,
+    .dashboard-card span,
+    .stat-card span
+) {
+    color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] :is(
+    .auth-brand,
+    .auth-brand h1,
+    .auth-brand p,
+    .auth-brand span,
+    .welcome,
+    .welcome h1,
+    .welcome p,
+    .dashboard-welcome,
+    .dashboard-welcome h1,
+    .dashboard-welcome p,
+    .dashboard-welcome span,
+    .stats-box,
+    .stats-box h2,
+    .stats-box span,
+    .stats-box strong,
+    .cta-btn
+) {
+    color: #f8fafc !important;
+}
+
+html[data-theme="dark"] :is(
+    .logo,
+    .logo-text,
+    .brand,
+    .nav-links a,
+    .login-btn,
+    .feature-card h3,
+    .notice-card h3,
+    .opportunity-card h3,
+    .notice-detail-card h1,
+    .opportunity-entry h2,
+    .campus-issue-card h3,
+    .study-group-card h3,
+    .private-study-group-card h1,
+    .panel h2,
+    .note-title,
+    .dashboard-card strong
+) {
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] :is(
+    .logo-text span,
+    .nav-links a:hover,
+    .nav-links a.active,
+    .section-label,
+    .section-heading h2 span,
+    .feature-card a,
+    .notice-list-item > strong,
+    .small-label,
+    .switch-auth a,
+    .dashboard-table a,
+    .section-link,
+    .study-group-private-link,
+    .private-study-group-back,
+    .private-study-group-course,
+    .study-group-course,
+    .cta-label
+) {
+    color: #a5b4fc !important;
+}
+
+html[data-theme="dark"] :is(
+    input,
+    textarea,
+    select
+) {
+    border-color: #475569 !important;
+    background: #0f172a !important;
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+    color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] :is(
+    table,
+    th,
+    td,
+    .dashboard-table th,
+    .dashboard-table td
+) {
+    border-color: #334155 !important;
+}
+
+html[data-theme="dark"] :is(
+    th,
+    .dashboard-table th
+) {
+    background: #1e293b !important;
+}
+
+html[data-theme="dark"] :is(
+    .hero-trust strong,
+    .circle-inner strong,
+    .visual-card strong,
+    .hero-content > p,
+    .section-heading h2,
+    .section-heading p,
+    .feature-card p,
+    .company,
+    .opportunity-meta,
+    .cta-content h2,
+    .cta-content p,
+    .dashboard-welcome p,
+    .dashboard-stat .stat-label,
+    .dashboard-stat .stat-number,
+    .private-study-group-meeting p
+) {
+    color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] :is(
+    .internship,
+    .scholarship,
+    .job,
+    .opportunity-type,
+    .opportunity-entry-type,
+    .notice-detail-type,
+    .campus-issue-category,
+    .issue-status,
+    .study-group-course,
+    .private-study-group-course
+) {
+    border-color: #475569 !important;
+    background: #1e293b !important;
+    color: #c7d2fe !important;
+}
+
+html[data-theme="dark"] :is(
+    .hero,
+    .features-section,
+    .notices-section,
+    .opportunities-section,
+    .auth-page,
+    .dashboard-page
+) {
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] a {
+    color: #c7d2fe;
+}
+
+html[data-theme="dark"] :is(
+    .primary-btn,
+    .register-btn,
+    .auth-button,
+    .auth-button span,
+    .study-group-button,
+    .issue-submit-button,
+    .button,
+    .btn-login,
+    .theme-toggle
+) {
+    color: #fff !important;
+}
+
+html[data-theme="dark"] :is(
+    .secondary-btn,
+    .nav-toggle,
+    .login-options a:hover,
+    .dashboard-nav,
+    .button-muted,
+    .logout-button,
+    .private-study-group-meeting
+) {
+    border-color: #475569 !important;
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] .nav-toggle span {
+    background: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] :is(
+    .nav-links a:hover,
+    .login-options a:hover
+) {
+    background: #312e81 !important;
+}
+
+html[data-theme="dark"] :is(.flash, .alert.success) {
+    border-color: #166534 !important;
+    background: #052e16 !important;
+    color: #bbf7d0 !important;
+}
+
+html[data-theme="dark"] :is(.error, .alert.error, .error-message) {
+    border-color: #7f1d1d !important;
+    background: #450a0a !important;
+    color: #fecaca !important;
+}
+
+html[data-theme="dark"] .theme-toggle {
+    border-color: #475569;
+    background: #1e293b;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+    border-color: #818cf8;
+    background: #312e81;
+}
+
+@media (max-width: 950px) {
+    .theme-toggle-nav {
+        width: 40px;
+        height: 40px;
+    }
+}
