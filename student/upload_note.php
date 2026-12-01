@@ -6,6 +6,14 @@ require_once __DIR__ . "/../config/db.php";
 
 $success = "";
 $error = "";
+$formTitle = is_string($_POST['title'] ?? null)
+    ? $_POST['title']
+    : (is_string($_GET['title'] ?? null) ? $_GET['title'] : '');
+$formCourseId = (int) (
+    is_string($_POST['course_id'] ?? null)
+        ? $_POST['course_id']
+        : (is_string($_GET['course_id'] ?? null) ? $_GET['course_id'] : 0)
+);
 
 // Fetch courses for dropdown
 $courses_query = mysqli_query(
@@ -336,7 +344,7 @@ include __DIR__ . "/../includes/header.php";
 }
 </style>
 
-<div class="upload-container">
+<div class="upload-container" id="upload-form">
     <h2>Upload Study Notes</h2>
 
     <p class="upload-subtitle">
@@ -370,7 +378,7 @@ include __DIR__ . "/../includes/header.php";
                 name="title"
                 maxlength="200"
                 placeholder="e.g. Database Normalization Notes"
-                value="<?= htmlspecialchars($_POST['title'] ?? '') ?>"
+                value="<?= htmlspecialchars($formTitle, ENT_QUOTES, 'UTF-8') ?>"
                 required
             >
         </div>
@@ -402,9 +410,7 @@ include __DIR__ . "/../includes/header.php";
                         <option
                             value="<?= (int) $course['course_id'] ?>"
                             <?= (
-                                isset($_POST['course_id']) &&
-                                (int) $_POST['course_id'] ===
-                                (int) $course['course_id']
+                                $formCourseId === (int) $course['course_id']
                             ) ? 'selected' : '' ?>
                         >
                             <?= htmlspecialchars($course['course_code']) ?>

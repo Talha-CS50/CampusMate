@@ -167,13 +167,13 @@ $requestCoursesResult = $isStudentLoggedIn
 
 $noteRequestsResult = mysqli_query(
     $conn,
-    "SELECT r.request_id, r.requested_title, r.details, r.status, r.created_at,
+    "SELECT r.request_id, r.course_id, r.requested_title, r.details, r.status, r.created_at,
             c.course_code, c.course_name, s.name AS requester_name
      FROM note_requests r
      INNER JOIN courses c ON r.course_id = c.course_id
      INNER JOIN students s ON r.student_db_id = s.student_db_id
-     ORDER BY CASE r.status WHEN 'Open' THEN 0 ELSE 1 END,
-              r.created_at DESC
+     WHERE r.status = 'Open'
+     ORDER BY r.created_at DESC
      LIMIT 100"
 );
 $noteRequestCount = mysqli_num_rows($noteRequestsResult);
@@ -511,6 +511,22 @@ $noteCount = mysqli_num_rows($result);
             margin-top: 9px;
             color: #64748b;
             font-size: 11px;
+        }
+
+        .note-request-upload-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 11px;
+            border-radius: 7px;
+            background: #1d4ed8;
+            color: #fff;
+            font-size: 12px;
+            font-weight: 650;
+            text-decoration: none;
+        }
+
+        .note-request-upload-link:hover {
+            background: #173b70;
         }
 
         .note-request-empty {
@@ -1312,6 +1328,17 @@ if (file_exists($headerPath)) {
                                     <span>Requested by <?= e($request['requester_name']) ?></span>
                                     <span><?= e(date('M d, Y', strtotime($request['created_at']))) ?></span>
                                 </div>
+                                <?php if ($isStudentLoggedIn && $request['status'] === 'Open'): ?>
+                                    <a
+                                        class="note-request-upload-link"
+                                        href="upload_note.php?<?= e(http_build_query([
+                                            'course_id' => (int)$request['course_id'],
+                                            'title' => $request['requested_title'],
+                                        ])) ?>#upload-form"
+                                    >
+                                        Upload Note
+                                    </a>
+                                <?php endif; ?>
                             </article>
                         <?php endwhile; ?>
                     <?php endif; ?>

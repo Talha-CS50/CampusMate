@@ -27,7 +27,7 @@ $notesUrl = $isLoggedIn
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="/CampusMate/assets/css/style.css?v=20261124-mobile-menu-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/style.css?v=20261124-login-dropdown-1">
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
 
     <title>Campus Mate</title>
@@ -128,16 +128,17 @@ $notesUrl = $isLoggedIn
 
                 <?php else: ?>
 
-                    <a href="/CampusMate/student/login.php" class="login-btn">
-                        Login
-                    </a>
+                    <details class="login-dropdown">
+                        <summary class="login-btn">Login</summary>
+                        <div class="login-options">
+                            <a href="/CampusMate/student/login.php">Student</a>
+                            <a href="/CampusMate/alumni/login.php">Alumni</a>
+                            <a href="/CampusMate/admin/login.php">Admin</a>
+                        </div>
+                    </details>
 
                     <a href="/CampusMate/student/register.php" class="register-btn">
                         Get Started
-                    </a>
-
-                    <a href="/CampusMate/alumni/login.php" class="login-btn">
-                        Alumni
                     </a>
 
                 <?php endif; ?>

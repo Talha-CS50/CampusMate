@@ -44,6 +44,7 @@ a {
 }
 
 .nav-container {
+    position: relative;
     min-height: 76px;
 
     display: flex;
@@ -136,6 +137,9 @@ a {
     display: flex;
     align-items: center;
     gap: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .nav-links a {
@@ -183,7 +187,7 @@ a {
     display: flex;
     flex: 1;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 30px;
     min-width: 0;
 }
@@ -230,6 +234,58 @@ a {
     display: flex;
     align-items: center;
     gap: 10px;
+}
+
+.login-dropdown {
+    position: relative;
+}
+
+.login-dropdown > summary {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.login-dropdown > summary::-webkit-details-marker {
+    display: none;
+}
+
+.login-dropdown > summary::after {
+    width: 0;
+    height: 0;
+    border-top: 5px solid currentColor;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+    content: "";
+}
+
+.login-options {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 1001;
+    min-width: 150px;
+    padding: 6px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 12px 25px rgba(15, 23, 42, .14);
+}
+
+.login-options a {
+    display: block;
+    padding: 9px 11px;
+    border-radius: 7px;
+    color: #4b5563;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-options a:hover {
+    background: #f5f3ff;
+    color: #6366f1;
 }
 
 .login-btn {
@@ -1968,6 +2024,8 @@ a {
     }
 
     .nav-links {
+        position: static;
+        transform: none;
         width: 100%;
         align-items: stretch;
         flex-direction: column;
