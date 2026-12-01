@@ -9,15 +9,12 @@ $isStudentLoggedIn = (int)($_SESSION['student_db_id'] ?? 0) > 0;
 $isAlumniLoggedIn = (int)($_SESSION['alumni_db_id'] ?? 0) > 0;
 $isAdminLoggedIn = (int)($_SESSION['admin_id'] ?? 0) > 0;
 $isLoggedIn = campusMateHasAccess();
-$noticesUrl = $isLoggedIn
-    ? '/CampusMate/student/notices.php'
-    : campusMateStudentLoginUrl('notices');
-$campusIssuesUrl = $isLoggedIn
-    ? '/CampusMate/student/campus_issues.php'
-    : campusMateStudentLoginUrl('campus-issues');
 $notesUrl = $isLoggedIn
     ? '/CampusMate/student/notes.php'
     : campusMateStudentLoginUrl('notes');
+$studyGroupsUrl = $isStudentLoggedIn
+    ? '/CampusMate/student/study_groups.php'
+    : campusMateStudentLoginUrl('study-groups');
 ?>
 
 <!DOCTYPE html>
@@ -76,16 +73,12 @@ $notesUrl = $isLoggedIn
                     Features
                 </a>
 
-                <a href="<?= htmlspecialchars($noticesUrl, ENT_QUOTES, 'UTF-8') ?>">
-                    Notices
-                </a>
-
-                <a href="<?= htmlspecialchars($campusIssuesUrl, ENT_QUOTES, 'UTF-8') ?>">
-                    Campus Issues
-                </a>
-
                 <a href="<?= htmlspecialchars($notesUrl, ENT_QUOTES, 'UTF-8') ?>">
                     Notes
+                </a>
+
+                <a href="<?= htmlspecialchars($studyGroupsUrl, ENT_QUOTES, 'UTF-8') ?>">
+                    Study Groups
                 </a>
 
             </nav>

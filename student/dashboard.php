@@ -520,6 +520,17 @@ include "../includes/header.php";
                 </p>
             </a>
 
+            <a href="study_groups.php" class="shortcut-card">
+                <div class="shortcut-icon">👥</div>
+
+                <h3>Study Groups</h3>
+
+                <p>
+                    Find classmates studying the same course,
+                    or create a group of your own.
+                </p>
+            </a>
+
             <a href="profile.php" class="shortcut-card">
                 <div class="shortcut-icon">👤</div>
 
