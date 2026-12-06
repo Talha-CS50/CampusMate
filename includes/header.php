@@ -12,9 +12,15 @@ $isLoggedIn = campusMateHasAccess();
 $notesUrl = $isLoggedIn
     ? '/CampusMate/student/notes.php'
     : campusMateStudentLoginUrl('notes');
-$studyGroupsUrl = $isStudentLoggedIn
-    ? '/CampusMate/student/study_groups.php'
-    : campusMateStudentLoginUrl('study-groups');
+$noticesUrl = $isLoggedIn
+    ? '/CampusMate/student/notices.php'
+    : campusMateStudentLoginUrl('notices');
+$opportunitiesUrl = $isLoggedIn
+    ? '/CampusMate/student/opportunities.php'
+    : campusMateStudentLoginUrl('opportunities');
+$campusIssuesUrl = $isLoggedIn
+    ? '/CampusMate/student/campus_issues.php'
+    : campusMateStudentLoginUrl('campus-issues');
 ?>
 
 <!DOCTYPE html>
@@ -79,8 +85,12 @@ $studyGroupsUrl = $isStudentLoggedIn
                     Notes
                 </a>
 
-                <a href="<?= htmlspecialchars($studyGroupsUrl, ENT_QUOTES, 'UTF-8') ?>">
-                    Study Groups
+                <a href="<?= htmlspecialchars($noticesUrl, ENT_QUOTES, 'UTF-8') ?>">
+                    Notices
+                </a>
+
+                <a href="<?= htmlspecialchars($opportunitiesUrl, ENT_QUOTES, 'UTF-8') ?>">
+                    Opportunities
                 </a>
 
             </nav>

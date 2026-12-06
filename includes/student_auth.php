@@ -10,7 +10,6 @@ function campusMateStudentRedirects(): array
         'profile' => 'profile.php',
         'opportunities' => 'opportunities.php',
         'campus-issues' => 'campus_issues.php',
-        'study-groups' => 'study_groups.php',
     ];
 }
 

@@ -100,12 +100,6 @@ html[data-theme="dark"] :is(
     .issue-submit-card,
     .campus-issue-card,
     .campus-issues-empty,
-    .study-groups-page,
-    .study-group-create,
-    .study-group-card,
-    .study-groups-empty,
-    .private-study-group-page,
-    .private-study-group-card,
     .alumni-opportunity-form,
     .edit-profile-container,
     .profile-card,
@@ -181,10 +175,6 @@ html[data-theme="dark"] :is(
     .issue-submit-card,
     .campus-issue-card,
     .campus-issues-empty,
-    .study-group-create,
-    .study-group-card,
-    .study-groups-empty,
-    .private-study-group-card,
     .alumni-opportunity-form,
     .edit-profile-container,
     .profile-card,
@@ -222,10 +212,6 @@ html[data-theme="dark"] :is(
     .opportunity-entry-date,
     .opportunity-organization,
     .campus-issue-date,
-    .study-group-members,
-    .study-group-owner,
-    .private-study-group-organizer,
-    .private-study-group-joined,
     .form-heading p,
     .switch-auth,
     .dashboard-content p,
@@ -268,8 +254,6 @@ html[data-theme="dark"] :is(
     .notice-detail-card h1,
     .opportunity-entry h2,
     .campus-issue-card h3,
-    .study-group-card h3,
-    .private-study-group-card h1,
     .panel h2,
     .note-title,
     .dashboard-card strong
@@ -289,10 +273,6 @@ html[data-theme="dark"] :is(
     .switch-auth a,
     .dashboard-table a,
     .section-link,
-    .study-group-private-link,
-    .private-study-group-back,
-    .private-study-group-course,
-    .study-group-course,
     .cta-label
 ) {
     color: #a5b4fc !important;
@@ -344,8 +324,7 @@ html[data-theme="dark"] :is(
     .cta-content p,
     .dashboard-welcome p,
     .dashboard-stat .stat-label,
-    .dashboard-stat .stat-number,
-    .private-study-group-meeting p
+    .dashboard-stat .stat-number
 ) {
     color: #cbd5e1 !important;
 }
@@ -358,9 +337,7 @@ html[data-theme="dark"] :is(
     .opportunity-entry-type,
     .notice-detail-type,
     .campus-issue-category,
-    .issue-status,
-    .study-group-course,
-    .private-study-group-course
+    .issue-status
 ) {
     border-color: #475569 !important;
     background: #1e293b !important;
@@ -387,7 +364,6 @@ html[data-theme="dark"] :is(
     .register-btn,
     .auth-button,
     .auth-button span,
-    .study-group-button:not(.study-group-secondary):not(.study-group-danger),
     .issue-submit-button,
     .button:not(.button-muted):not(.button-danger):not(.button-secondary),
     .btn-login,
@@ -402,8 +378,7 @@ html[data-theme="dark"] :is(
     .login-options a:hover,
     .dashboard-nav,
     .button-muted,
-    .logout-button,
-    .private-study-group-meeting
+    .logout-button
 ) {
     border-color: #475569 !important;
     background: #1e293b !important;
@@ -493,10 +468,6 @@ html[data-theme="dark"] body :is(
     .switch-auth a,
     .dashboard-table a,
     .section-link,
-    .study-group-private-link,
-    .private-study-group-back,
-    .private-study-group-course,
-    .study-group-course,
     .cta-label
 ) {
     color: var(--dark-accent) !important;
@@ -510,10 +481,6 @@ html[data-theme="dark"] body :is(
     .opportunity-entry-date,
     .opportunity-organization,
     .campus-issue-date,
-    .study-group-members,
-    .study-group-owner,
-    .private-study-group-organizer,
-    .private-study-group-joined,
     .form-heading p,
     .switch-auth,
     .hero-trust small,
@@ -543,8 +510,6 @@ html[data-theme="dark"] body :is(
     .register-btn,
     .auth-button,
     .auth-button span,
-    .study-group-button,
-    .study-group-button span,
     .issue-submit-button,
     .button:not(.button-muted):not(.button-danger):not(.button-secondary),
     .btn-login,
@@ -554,12 +519,11 @@ html[data-theme="dark"] body :is(
 }
 
 html[data-theme="dark"] :is(
-    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.study-group-secondary):not(.study-group-danger):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
+    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
     input[type="submit"],
     .primary-btn,
     .register-btn,
     .auth-button,
-    .study-group-button,
     .issue-submit-button,
     .opportunity-admin-button,
     .button:not(.button-muted):not(.button-danger):not(.button-secondary),
@@ -569,7 +533,6 @@ html[data-theme="dark"] :is(
     .opportunity-btn,
     .cta-btn,
     .study-banner-button,
-    .private-study-group-button,
     .btn-login
 ) {
     border: 1px solid #818cf8 !important;
@@ -579,12 +542,11 @@ html[data-theme="dark"] :is(
 }
 
 html[data-theme="dark"] :is(
-    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.study-group-secondary):not(.study-group-danger):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
+    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
     input[type="submit"],
     .primary-btn,
     .register-btn,
     .auth-button,
-    .study-group-button,
     .issue-submit-button,
     .opportunity-admin-button,
     .button,
@@ -594,7 +556,6 @@ html[data-theme="dark"] :is(
     .opportunity-btn,
     .cta-btn,
     .study-banner-button,
-    .private-study-group-button,
     .btn-login
 ) :is(span) {
     color: #fff !important;
@@ -605,7 +566,6 @@ html[data-theme="dark"] :is(
     .button-muted,
     .button-secondary,
     .btn-secondary,
-    .study-group-secondary,
     .notice-back-button,
     .profile-back-button
 ) {
@@ -618,7 +578,6 @@ html[data-theme="dark"] :is(
 html[data-theme="dark"] :is(
     .button-danger,
     .profile-delete-button,
-    .study-group-danger,
     .issue-reject,
     .logout-button
 ) {
@@ -630,7 +589,6 @@ html[data-theme="dark"] :is(
 html[data-theme="dark"] :is(
     .button-danger,
     .profile-delete-button,
-    .study-group-danger,
     .issue-reject,
     .logout-button
 ):hover {
@@ -652,7 +610,6 @@ html[data-theme="dark"] :is(
     .button-muted,
     .button-secondary,
     .btn-secondary,
-    .study-group-secondary,
     .notice-back-button,
     .profile-back-button
 ):hover {
@@ -661,12 +618,11 @@ html[data-theme="dark"] :is(
 }
 
 html[data-theme="dark"] :is(
-    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.study-group-secondary):not(.study-group-danger):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
+    button[type="submit"]:not(.button-muted):not(.button-danger):not(.button-secondary):not(.btn-secondary):not(.issue-approve):not(.issue-reject):not(.profile-delete-button):not(.logout-button),
     input[type="submit"],
     .primary-btn,
     .register-btn,
     .auth-button,
-    .study-group-button:not(.study-group-secondary):not(.study-group-danger),
     .issue-submit-button,
     .opportunity-admin-button,
     .button:not(.button-muted):not(.button-danger):not(.button-secondary),
@@ -676,7 +632,6 @@ html[data-theme="dark"] :is(
     .opportunity-btn,
     .cta-btn,
     .study-banner-button,
-    .private-study-group-button,
     .btn-login
 ):hover {
     background: #4338ca !important;
