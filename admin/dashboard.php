@@ -669,7 +669,7 @@ $adminName = e($_SESSION['admin_name'] ?? 'Admin');
         }
     </style>
     <link rel="stylesheet" href="/CampusMate/assets/css/motion.css?v=20261124-calm-motion-1">
-    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-1">
+    <link rel="stylesheet" href="/CampusMate/assets/css/dark-mode.css?v=20261201-theme-4">
 </head>
 <body>
     <header class="topbar">
